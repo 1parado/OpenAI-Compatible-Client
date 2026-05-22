@@ -1,0 +1,12 @@
+{
+  "name": "openapi-compatible-client",
+  "version": "1.0.0",
+  "description": "Minimal OpenAI-compatible API client",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "chat": "node index.js chat",
+    "stream": "node index.js stream"
+  },
+  "license": "MIT"
+}
